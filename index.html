@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <h1>Task Manager</h1>
+      <div class="right">
+        <i class="ri-moon-fill"></i>
+        <button class="create-task">Create Task</button>
+      </div>
+    </nav>
+
+    <div class="tasks">
+      <div class="task">
+        <h1>Task Title</h1>
+        <h4>category : personal</h4>
+        <div class="options">
+          <button class="edit">Edit</button>
+          <button class="complete">Complete</button>
+          <button class="delete">Delete</button>
+        </div>
+      </div>
+    </div>
+
+    <form>
+      <div class="cross"><i class="ri-close-line"></i></div>
+      <input required type="text" placeholder="Enter task title" />
+      <div class="categories">
+        <label for="category">Choose a category:</label>
+        <select required id="category">
+          <option value="">Select Category</option>
+          <option value="Personal">Personal</option>
+          <option value="Work">Work</option>
+          <option value="Study">Study</option>
+          <option value="Coding">Coding</option>
+          <option value="College">College</option>
+          <option value="Health">Health</option>
+          <option value="Fitness">Fitness</option>
+          <option value="Shopping">Shopping</option>
+          <option value="Finance">Finance</option>
+          <option value="Home">Home</option>
+          <option value="Travel">Travel</option>
+          <option value="Meeting">Meeting</option>
+          <option value="Important">Important</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+      <button type="submit" id="add">Add task</button>
+    </form>
+    <script src="./script.js"></script>
+  </body>
+</html>

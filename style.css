@@ -1,0 +1,171 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+  padding: 10px;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background-color: #f5f5dc;
+  border-radius: 25px;
+  width: calc(100% - 20px);
+  box-shadow: 1px 3px 2px rgba(0, 0, 0, 0.393);
+}
+
+button {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover
+{
+  transform: scale(1.1);
+}
+nav button {
+  padding: 10px 20px;
+  border: 0.1px solid black;
+  border-radius: 20px;
+}
+
+nav .right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+nav .right i {
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.tasks {
+  height: calc(100% - 100px);
+
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  width: calc(100% - 20px);
+  align-items: center;
+  justify-content: center;
+}
+
+.tasks .task {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  height: 200px;
+  width: 300px;
+  background-color: whitesmoke;
+  padding: 20px;
+  border: 5px solid #99c2ff;
+  border-radius: 20px;
+  box-shadow: 1px 3px 2px rgba(0, 0, 0, 0.393);
+}
+
+.tasks .task .options {
+  display: flex;
+  gap: 20px;
+}
+
+.tasks .task button {
+  padding: 10px 15px;
+  border: 1px solid black;
+  border-radius: 10px;
+}
+
+.tasks .task .options .edit {
+  background-color: #fbc02d;
+}
+
+.tasks .task .options .complete {
+  background-color: #bbdc12;
+}
+
+.tasks .task .options .delete {
+  background-color: #ff5d5d;
+}
+
+form {
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.558);
+  height: 100%;
+  width: 100%;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 45px;
+  transition: 0.3s ease;
+}
+
+form input {
+  width: 40%;
+  height: 5%;
+  padding: 20px;
+  border: none;
+  border-radius: 20px;
+  background-color: rgb(252, 242, 223);
+}
+
+form input:focus {
+  outline: none;
+}
+
+form .categories {
+  color: rgb(255, 255, 255);
+  width: 35%;
+  display: flex;
+  justify-content: space-between;
+  height: 50px;
+  align-items: center;
+}
+
+form .categories select {
+  padding: 10px;
+}
+
+form button {
+  padding: 10px 20px;
+  background-color: wheat;
+}
+
+form .cross {
+  position: absolute;
+  left: 68%;
+  top: 34%;
+}
+
+form .cross i {
+  font-size: 20px;
+  color: white;
+  cursor: pointer;
+}
+
+.tasks .completed {
+  background-color: #bbdc12;
+}
+
+.dark-theme {
+  background-color: black;
+}
+
+.dark-theme-shadows {
+  box-shadow: 4px 5px 2px rgba(255, 255, 255, 0.376);
+}
